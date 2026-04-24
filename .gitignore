@@ -6,3 +6,6 @@ keypoints/
 *.h5
 *.keras
 *.mp4
+*.npy
+X.npy
+Y.npy
