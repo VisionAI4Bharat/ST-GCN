@@ -1,0 +1,33 @@
+{
+  "download_directory": "./retail_stgcn_dataset",
+  "categories": [
+    {
+      "query": "smash and grab retail theft cctv",
+      "count": 10
+    },
+    {
+      "query": "shoplifter running away from store cctv",
+      "count": 10
+    },
+    {
+      "query": "thief filling bag with stolen goods cctv",
+      "count": 10
+    },
+    {
+      "query": "customer falling down in store cctv",
+      "count": 10
+    },
+    {
+      "query": "physical altercation in retail store cctv",
+      "count": 10
+    },
+    {
+      "query": "customer walking and pushing shopping cart cctv",
+      "count": 10
+    },
+    {
+      "query": "customer reaching high top shelf cctv",
+      "count": 10
+    }
+  ]
+}

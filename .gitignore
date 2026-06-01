@@ -1,0 +1,17 @@
+# Ignore PyTorch Model Weights
+*.pth
+*.pt
+
+# Ignore Heavy Video and NumPy Data
+*.mp4
+*.avi
+*.npy
+model_ready_data/
+
+# Ignore Python Cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Ignore Raw Video Dataset
+retail_stgcn_dataset/
+*.m4a
